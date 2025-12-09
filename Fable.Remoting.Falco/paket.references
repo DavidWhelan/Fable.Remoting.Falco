@@ -1,0 +1,6 @@
+FSharp.Core
+Microsoft.AspNetCore.WebUtilities
+Microsoft.Net.Http.Headers
+Falco
+Fable.Remoting.Server
+File:TypeShape.fs TypeShape

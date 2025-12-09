@@ -1,0 +1,40 @@
+NUGET
+  remote: https://www.nuget.org/api/v2
+    Fable.Remoting.Json (2.25) - restriction: || (>= net462) (>= netstandard2.0)
+      FSharp.Core (>= 6.0) - restriction: || (>= net462) (>= netstandard2.0)
+      Newtonsoft.Json (>= 13.0.3) - restriction: || (>= net462) (>= netstandard2.0)
+    Fable.Remoting.MsgPack (1.25) - restriction: || (>= net462) (>= netstandard2.0)
+      FSharp.Core (>= 4.7.2) - restriction: || (>= net462) (>= netstandard2.0)
+      System.ValueTuple (>= 4.4) - restriction: >= net462
+    Fable.Remoting.Server (5.42)
+      Fable.Remoting.Json (>= 2.25) - restriction: || (>= net462) (>= netstandard2.0)
+      Fable.Remoting.MsgPack (>= 1.25) - restriction: || (>= net462) (>= netstandard2.0)
+      FSharp.Core (>= 6.0) - restriction: || (>= net462) (>= netstandard2.0)
+      Microsoft.AspNetCore.WebUtilities (>= 2.3) - restriction: || (>= net462) (>= netstandard2.0)
+      Microsoft.IO.RecyclableMemoryStream (>= 3.0 < 4.0) - restriction: || (>= net462) (>= netstandard2.0)
+      Microsoft.Net.Http.Headers (>= 2.3) - restriction: || (>= net462) (>= netstandard2.0)
+    Falco (5.1)
+      Falco.Markup (>= 1.4) - restriction: >= net8.0
+      FSharp.Core (>= 6.0) - restriction: >= net8.0
+    Falco.Markup (1.4) - restriction: >= net8.0
+      FSharp.Core (>= 4.5.2) - restriction: >= netstandard2.0
+    FSharp.Core (10.0.100)
+    Microsoft.AspNetCore.WebUtilities (9.0.11)
+      Microsoft.Net.Http.Headers (>= 9.0.11) - restriction: >= net9.0
+    Microsoft.Extensions.Primitives (10.0) - restriction: >= net9.0
+    Microsoft.IO.RecyclableMemoryStream (3.0.1) - restriction: || (>= net462) (>= netstandard2.0)
+      System.Memory (>= 4.5.5) - restriction: && (>= netstandard2.0) (< netstandard2.1)
+    Microsoft.Net.Http.Headers (9.0.11)
+      Microsoft.Extensions.Primitives (>= 9.0.11) - restriction: >= net9.0
+    Newtonsoft.Json (13.0.4) - restriction: || (>= net462) (>= netstandard2.0)
+    System.Buffers (4.6.1) - restriction: || (&& (>= net462) (>= netstandard2.0)) (&& (< netcoreapp2.1) (>= netstandard2.0) (< netstandard2.1))
+    System.Memory (4.6.3) - restriction: || (&& (>= net462) (>= netstandard2.0)) (&& (>= netstandard2.0) (< netstandard2.1))
+      System.Buffers (>= 4.6.1) - restriction: || (>= net462) (&& (< netcoreapp2.1) (>= netstandard2.0) (< netstandard2.1))
+      System.Numerics.Vectors (>= 4.6.1) - restriction: || (>= net462) (&& (< netcoreapp2.1) (>= netstandard2.0) (< netstandard2.1))
+      System.Runtime.CompilerServices.Unsafe (>= 6.1.2) - restriction: || (>= net462) (&& (< netcoreapp2.1) (>= netstandard2.0) (< netstandard2.1))
+    System.Numerics.Vectors (4.6.1) - restriction: || (&& (>= net462) (>= netstandard2.0)) (&& (< netcoreapp2.1) (>= netstandard2.0) (< netstandard2.1))
+    System.Runtime.CompilerServices.Unsafe (6.1.2) - restriction: || (&& (>= net462) (>= netstandard2.0)) (&& (< netcoreapp2.1) (>= netstandard2.0) (< netstandard2.1))
+    System.ValueTuple (4.6.1) - restriction: >= net462
+GITHUB
+  remote: eiriktsarpalis/TypeShape
+    src/TypeShape/TypeShape.fs (6e7fe07c799de723de7e4b32d64a4fd6c1697c7f)

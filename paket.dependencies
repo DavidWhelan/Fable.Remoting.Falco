@@ -1,0 +1,8 @@
+source https://www.nuget.org/api/v2
+
+nuget FSharp.Core
+nuget Microsoft.AspNetCore.WebUtilities <= 9.0.11
+nuget Microsoft.Net.Http.Headers <= 9.0.11
+nuget Falco
+nuget Fable.Remoting.Server
+github eiriktsarpalis/TypeShape:10.0.0 src/TypeShape/TypeShape.fs
